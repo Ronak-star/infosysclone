@@ -1,0 +1,605 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #0b1f3a;
+    color: white;
+    padding: 15px 20px;
+}
+
+header h1 {
+    display: inline;
+}
+
+nav {
+    float: right;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+section:first-of-type {
+    background: #f4f4f4;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+section:first-of-type h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+section:first-of-type p {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #0073e6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005bb5;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #0b1f3a;
+}
+
+section h3 {
+    margin-top: 15px;
+    color: #0073e6;
+}
+
+/* List */
+ul {
+    margin-left: 20px;
+}
+
+/* Footer */
+footer {
+    background: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.7);
+    color:white;
+    z-index:1000;
+
+    /* animation */
+    animation:slideDown 0.8s ease;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* MENU */
+.menu a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    position:relative;
+}
+
+/* underline animation 
+.menu a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:white;
+    transition:0.3s;
+}
+*/
+.menu a:hover::after{
+    width:100%;
+}
+
+/* ICONS */
+.icons{
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* NAVBAR ANIMATION */
+@keyframes slideDown{
+    from{
+        transform:translateY(-100%);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+
+/* MENU BUTTON */
+.menu-btn{
+    position:fixed;
+    top:15px;
+    right:20px;
+    font-size:25px;
+    color:white;
+    cursor:pointer;
+    z-index:1100;
+}
+
+/* SIDE MENU */
+.side-menu{
+    position:fixed;
+    top:0;
+    right:-100%;
+    width:400px;
+    height:100%;
+    background:linear-gradient(135deg,#f5f5f5,#eaeaea);
+    padding:30px;
+    transition:0.5s ease;
+    z-index:1200;
+    overflow:auto;
+}
+
+/* OPEN STATE */
+.side-menu.active{
+    right:0;
+}
+
+/* HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.close-btn{
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* CONTENT */
+.menu-content{
+    margin-top:30px;
+}
+
+.menu-content h3{
+    margin:15px 0;
+    font-size:22px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* HOVER ANIMATION */
+.menu-content h3:hover{
+    transform:translateX(10px);
+    color:#0073e6;
+}
+
+.menu-content p{
+    margin:10px 0;
+    color:#555;
+}
+
+/* SOCIAL */
+.social{
+    margin-top:20px;
+}
+
+.social span{
+    margin-right:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+/* SLIDER */
+.slider{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    opacity:0;
+    transition:1s;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    position:relative;
+    color:white;
+}
+
+/* DARK OVERLAY (only for image slide) */
+.overlay::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+/* CONTENT */
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:8%;
+    transform:translateY(-50%);
+    z-index:2;
+}
+
+.hero-content .tag{
+    font-size:14px;
+    margin-bottom:20px;
+    opacity:0.8;
+}
+
+.hero-content h1{
+    font-size:55px;
+    font-weight:bold;
+    line-height:1.2;
+    animation:fadeUp 1s ease;
+}
+
+.hero-content p{
+    margin-top:10px;
+}
+
+/* BUTTON 
+.hero-content button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:1px solid white;
+    background:transparent;
+    color:white;
+    cursor:pointer;
+    transition: width 0.5s;
+}
+
+.hero-content button:hover{
+    background:white;
+    color:black;
+}
+*/
+/* LEFT LINES */
+.side-lines{
+    position:absolute;
+    left:30px;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:2;
+}
+
+.line{
+    width:2px;
+    height:30px;
+    background:white;
+    margin:15px 0;
+    opacity:0.5;
+}
+
+/* SECOND SLIDE DESIGN */
+.right-design{
+    position:absolute;
+    right:8%;
+    bottom:5%;
+}
+
+.box{
+    width:120px;
+    height:350px;
+    background:#e6c7a6;
+    position:absolute;
+    right:60px;
+    bottom:0;
+}
+
+.flower{
+    width:220px;
+    position:absolute;
+    bottom:0;
+    right:0;
+}
+
+.butterfly{
+    width:200px;
+    position:absolute;
+    top:-80px;
+    right:80px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(30px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+
+.menu {
+  list-style: none;
+  padding: 20px;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  position: relative;
+  
+  
+}
+
+/* Animated underline */
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #000;
+  
+  transition: width 0.3s ease;
+}
+
+/* Hover effect */
+.menu a:hover::after {
+  width: 100%;
+}
+
+
+
+
+
+
+.bottom-menu a::after {
+  background-color: black;
+}
+
+
+/* only bottom menu text black */
+.bottom-menu a {
+  color: black;
+}
+
+.bottom-menu {
+  padding: 0;        /* remove left padding */
+  margin: 0;         /* remove default margin */
+}
+
+.bottom-menu li {
+  list-style: none;  /* remove bullets */
+  margin: 10px 0;
+}
+
+.bottom-menu a {
+  color: black;      /* text black */
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero-content button {
+    position: relative;
+    margin-top:20px;
+    padding:12px 25px;
+    border:1px solid white;   /* ✅ white border */
+    background:transparent;
+    color:white;              /* ✅ white text */
+    cursor:pointer;
+    overflow: hidden;
+}
+
+/* black fill animation */
+.hero-content button::before {
+    content: "";
+    position: absolute;
+    top:0;
+    left:0;
+    width:0%;
+    height:100%;
+    background:black;
+    transition: width 0.5s ease;
+    z-index:0;   /* behind text */
+}
+
+/* hover effect */
+.hero-content button:hover::before {
+    width:100%;
+}
+
+/* text always visible */
+.hero-content button span {
+    position: relative;
+    z-index:1;
+    color:white;
+}
+
+/* TEXT FIX (IMPORTANT) */
+.hero-content button span {
+    position: relative;
+    z-index:1;   /* always above */
+    color:white;
+}
+
+.hero-content button {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content button::before {
+    z-index: -1;   /* force behind */
+}
+
+
+
+.case-section {
+    margin-top: 30px;
+}
+
+.case-title {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.case {
+    margin-bottom: 15px;
+}
+
+.case span {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+
+
+
+.case-section {
+    margin-top: 40px;
+    color: white;
+    max-width: 700px;   /* width control (full page me nahi failne dega) */
+}
+
+.case-title {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.cases {
+    display: flex;
+    gap: 60px;   /* columns ke beech space */
+}
+
+.case {
+    width: 50%;
+}
+
+.case h3 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.view {
+    margin-top: 15px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 18px;
+    font-weight: 500;   /* light bold */
+    font-style: italic; /* italic */
+    color: #f2f2f2;     /* slightly soft white */
+}
+
+
+
